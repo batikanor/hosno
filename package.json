@@ -1,0 +1,28 @@
+{
+  "name": "hosno",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:backend": "bash scripts/dev-backend.sh",
+    "dev:all": "concurrently -n backend,web -c blue,green \"npm run dev:backend\" \"npm run dev\"",
+    "build": "next build",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@next/eslint-plugin-next": "latest",
+    "concurrently": "latest",
+    "lucide-react": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "typescript": "latest"
+  }
+}

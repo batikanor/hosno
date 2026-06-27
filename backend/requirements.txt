@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+soundfile
+torch
+torchaudio
+librosa
+imageio-ffmpeg
+chatterbox-tts
+perth

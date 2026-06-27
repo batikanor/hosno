@@ -1,0 +1,9 @@
+.DS_Store
+.next/
+node_modules/
+backend/generated/
+backend/uploads/
+backend/.venv/
+*.log
+__pycache__/
+*.pyc
