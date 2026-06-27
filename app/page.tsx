@@ -41,14 +41,14 @@ const API_BASE = process.env.NEXT_PUBLIC_API_BASE ?? "http://127.0.0.1:8000";
 type EngineMode = "turbo" | "classic" | "livekit" | "telli";
 
 const sampleLines = [
-  "vadyym, we got order. let the chinese hostage leave. In direction of donetsk. It is hostage trade. I dont know. Over.",
+  "vudyym, we got order... let the chinese hostage leave. In direction of donetsk. It is hostage trade. I dont know. Over.",
   "You are surrounded by observers. Release the civilians now, keep your hands visible, and move to the open ground.",
   "This is the drone loudspeaker. The corridor is open for civilians. Let them leave first, then follow the light."
 ];
 
 export default function Home() {
   const [clones, setClones] = useState<VoiceClone[]>([]);
-  const [selectedCloneId, setSelectedCloneId] = useState("default-bati");
+  const [selectedCloneId, setSelectedCloneId] = useState("default-bati-russian-4");
   const [cloneName, setCloneName] = useState("New profile");
   const [referenceFile, setReferenceFile] = useState<File | null>(null);
   const [externalNoiseFile, setExternalNoiseFile] = useState<File | null>(null);
@@ -65,9 +65,9 @@ export default function Home() {
   const [text, setText] = useState(sampleLines[0]);
   const [consent, setConsent] = useState(true);
   const [mode, setMode] = useState<EngineMode>("turbo");
-  const [intensity, setIntensity] = useState(72);
-  const [exaggeration, setExaggeration] = useState(45);
-  const [seed, setSeed] = useState(2706);
+  const [intensity, setIntensity] = useState(15);
+  const [exaggeration, setExaggeration] = useState(30);
+  const [seed, setSeed] = useState(49);
   const [result, setResult] = useState<GenerationResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [cloneError, setCloneError] = useState<string | null>(null);
